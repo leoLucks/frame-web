@@ -13,8 +13,8 @@ concurrency:
   cancel-in-progress: false
 env:
   FRAME_PAGES_ARTIFACT: frame-pages-${{ github.run_id }}-${{ github.run_attempt }}
-  FRAME_VERSION: "0.1.8"
-  FRAME_VERSION_CODE: "11"
+  FRAME_VERSION: "0.1.9"
+  FRAME_VERSION_CODE: "12"
   FRAME_API_ORIGIN: "https://frame-public-cloud-api.leojames19970101.chatgpt.site"
   FRAME_PAGES_ORIGIN: "https://leolucks.github.io"
 jobs:
@@ -37,17 +37,17 @@ jobs:
           release_dir="$RUNNER_TEMP/frame-release"
           mkdir -p "$release_dir"
           printf '%s  %s\n' \
-            '3865bdc0e357d550baf7c02e5d0721399bb34d313b03a6ed42128c679c439ef4' "$artifact_dir/$apk.part01" \
-            'e000f390f7fcb4b66786ee9fd7db3fd730f85338e396193a8e7c1dc85d53e4d3' "$artifact_dir/$apk.part02" \
-            '6459ac0df49e9952caf075dafde40517afd5139543bd91948c630cf915c821f0' "$artifact_dir/$apk.part03" \
-            '60070f8077308407b8658df015294c4da413806001e9f5f3c6e7f84f150852ef' "$artifact_dir/$web" \
+            '66f4e0eb4e9c54ace9abfd40af1339aac7c041975b48bafe6b4dfd0c3ea3bffa' "$artifact_dir/$apk.part01" \
+            'adb3bc742dab48958aac19ffb532783ef300341ca31b7a47d7d3687dbe4764d3' "$artifact_dir/$apk.part02" \
+            '7644e985974bc9ec05e09368ef8e1fa7648b11180237e9351fcd388a0d6b07c0' "$artifact_dir/$apk.part03" \
+            'e3742e226911a9883c23eb6c8c820818480de7a54966bf7e2ea85bfd5df790f8' "$artifact_dir/$web" \
             | sha256sum --check --strict -
           cat "$artifact_dir/$apk.part01" "$artifact_dir/$apk.part02" "$artifact_dir/$apk.part03" > "$release_dir/$apk"
           printf '%s  %s\n' \
-            '090625a8e3a30760ce27b7e154d26b842aed200da54cf2961647e81a972511ac' "$release_dir/$apk" \
+            '27ea4c50be7d0abb21632dd1fe41e004a40c91a5162eba9830759cecf61308d6' "$release_dir/$apk" \
             | sha256sum --check --strict -
           printf '%s  %s\n' \
-            '090625a8e3a30760ce27b7e154d26b842aed200da54cf2961647e81a972511ac' "$apk" \
+            '27ea4c50be7d0abb21632dd1fe41e004a40c91a5162eba9830759cecf61308d6' "$apk" \
             | cmp - "$artifact_dir/$apk.sha256"
           cp "$artifact_dir/$web" "$artifact_dir/$apk.sha256" "$release_dir/"
           (cd "$release_dir" && sha256sum --check --strict "$apk.sha256")
