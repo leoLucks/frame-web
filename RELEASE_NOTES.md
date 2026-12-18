@@ -1,16 +1,17 @@
-# FRAME 0.1.11
+# FRAME 0.1.12
 
-[FRAME 官网](https://leolucks.github.io/frame-web/official/) · [网页版](https://leolucks.github.io/frame-web/) · [Android 下载](https://github.com/leoLucks/frame-web/releases/download/v0.1.11/FRAME-0.1.11-android.apk)
+[FRAME 官网](https://leolucks.github.io/frame-web/official/) · [网页版](https://leolucks.github.io/frame-web/) · [Android 下载](https://github.com/leoLucks/frame-web/releases/download/v0.1.12/FRAME-0.1.12-android.apk)
 
-- 水印工作室共 104 款模板，光影边框按手机版首页顺序收录 15 类、55 款独立绘制的版式
-- 支持同图对比、收藏和自定义模板，可补录拍摄参数、设置头像与标识，单张导出 JPEG 或批量打包 ZIP
-- 更新相机、照片库、RAW 调色和云创界面，照片库只显示自己导入的照片
-- 本版暂未开放实时取景、遥控快门和曝光写入
+- 全站替换自绘下拉菜单，统一按钮、输入焦点与紧凑弹窗，调色分类支持单行横滑
+- 首页集中展示机身信息、状态刷新与断开连接；补充电量档位解析和属性读取降级
+- 相机照片自动读取完整目录，默认按拍摄时间最新优先，预览改为全屏大图
+- 修正 Android 尼康登录安全区与键盘避让，移除首页装饰样片及 RAW 演示样片
+- 水印保留 104 款模板；实时取景、遥控快门和曝光写入仍暂未开放
 
-现有 0.1.0 需先手动覆盖安装 0.1.11；之后可在 App 的「偏好与存储 → 版本更新」中检查、下载更新。安装最终由 Android 系统确认，下载校验失败会停止安装。
+现有 0.1.0 需先手动覆盖安装 0.1.12；之后可在 App 的「偏好与存储 → 版本更新」中检查、下载更新。安装最终由 Android 系统确认，下载校验失败会停止安装。
 
-APK：FRAME-0.1.11-android.apk（25409495 字节），SHA-256：`e614fc5067e7f3f0fe287f43ef0c0a324a0e7cc32eac9aa8bdabf1600f7b59f3`
+APK：FRAME-0.1.12-android.apk（25239986 字节），SHA-256：`87d9d6fc8747398eb65d1311e3c119a64074072fda5c0328a557f813c1092b23`
 
-网页：FRAME-0.1.11-web.zip，SHA-256：`0fb4ed56554e76ff7dde47759d3a974ecf0a1e646caf1fa735335c4e3a19664d`
+网页：FRAME-0.1.12-web.zip，SHA-256：`2f5d7b3333ee9d430c5c83424f9a2e3bc9b186ca990401536e1c67b5238fbc25`
 
 安装包签名与 0.1.0 一致，当前仍沿用开发签名。Android 端的下载和系统安装交互尚待真机验收。iOS 尚无已签名安装包；相机传图、遥控与私人云创同步仍在完善和验证中。
