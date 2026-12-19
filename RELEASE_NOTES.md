@@ -1,17 +1,16 @@
-# FRAME 0.1.12
+# FRAME 0.1.13
 
-[FRAME 官网](https://leolucks.github.io/frame-web/official/) · [网页版](https://leolucks.github.io/frame-web/) · [Android 下载](https://github.com/leoLucks/frame-web/releases/download/v0.1.12/FRAME-0.1.12-android.apk)
+[FRAME 官网](https://leolucks.github.io/frame-web/official/) · [网页版](https://leolucks.github.io/frame-web/) · [Android 下载](https://leolucks.github.io/frame-web/downloads/FRAME-0.1.13-android.apk)
 
-- 全站替换自绘下拉菜单，统一按钮、输入焦点与紧凑弹窗，调色分类支持单行横滑
-- 首页集中展示机身信息、状态刷新与断开连接；补充电量档位解析和属性读取降级
-- 相机照片自动读取完整目录，默认按拍摄时间最新优先，预览改为全屏大图
-- 修正 Android 尼康登录安全区与键盘避让，移除首页装饰样片及 RAW 演示样片
-- 水印保留 104 款模板；实时取景、遥控快门和曝光写入仍暂未开放
+- 更新下载新增官网直连和中断续传，暂停、网络错误后保留已下载进度
+- 更新检查与下载选择可上网网络，避免相机热点导致联网失败
+- 区分网络、空间、文件完整性、系统解析、版本与签名错误，失败时提供浏览器直连下载
+- 安装前继续验证完整文件、包名、版本和签名；现有旧版本可通过官网安装包覆盖升级
 
-现有 0.1.0 需先手动覆盖安装 0.1.12；之后可在 App 的「偏好与存储 → 版本更新」中检查、下载更新。安装最终由 Android 系统确认，下载校验失败会停止安装。
+旧版如遇 App 内更新失败，请从官网直连下载完整安装包，覆盖安装本版后使用新更新器，无需卸载原应用。新版支持官网直连、断线续传与 GitHub 备用下载。安装最终由 Android 系统确认，完整性、包名、版本或签名校验失败会停止安装。
 
-APK：FRAME-0.1.12-android.apk（25239986 字节），SHA-256：`87d9d6fc8747398eb65d1311e3c119a64074072fda5c0328a557f813c1092b23`
+APK：FRAME-0.1.13-android.apk（25336724 字节），SHA-256：`2468541c688ad4146ab464f3fdbb37618fe4f368f8fa3b8cc2186e9ffdaa7543`
 
-网页：FRAME-0.1.12-web.zip，SHA-256：`2f5d7b3333ee9d430c5c83424f9a2e3bc9b186ca990401536e1c67b5238fbc25`
+网页：FRAME-0.1.13-web.zip，SHA-256：`98a45f250c61a0e116774e17d58751d696a870f0901a25ce3d2e9bd513aa89c7`
 
 安装包签名与 0.1.0 一致，当前仍沿用开发签名。Android 端的下载和系统安装交互尚待真机验收。iOS 尚无已签名安装包；相机传图、遥控与私人云创同步仍在完善和验证中。
